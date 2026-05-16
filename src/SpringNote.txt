@@ -1,0 +1,37 @@
+M => Model  => business code
+V => View   =>
+C => Controller
+
+Controller in MVC is same as @Controller?
+
+
+Servlet => both business logic and view  => separated
+
+
+
+Servlet Lifecycle =>
+
+
+
+mvc request flow =>
+
+client server architecture =>
+
+
+3 tier architecture => it is a client server software pattern that organises application
+into three district logical and physical fires presentation(UI) Application
+(logic) and data (storage).
+this separation enhances scalability, security and maintainability by allowing
+independent development and scaling of each layer, making it ideal for web apps.
+
+Dispatcher servlet => acts as front Controller
+
+API Gateway =>
+
+
+Spring MVC crud operations using hibernate github =>
+
+
+4 @Controller class
+Employee /api/v1/employee/getAll
+

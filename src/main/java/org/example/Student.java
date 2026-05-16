@@ -10,8 +10,8 @@ public class Student {
     }
 
     public void setStudentId(int studentId) {
-        System.out.println("setting student id");
-        this.studentId = studentId;
+        System.out.println("setting Student1 id");
+        this.studentId = studentId;   
     }
 
     public String getStudentName() {
@@ -19,7 +19,7 @@ public class Student {
     }
 
     public void setStudentName(String studentName) {
-        System.out.println("setting student name");
+        System.out.println("setting Student1 name");
         this.studentName = studentName;
     }
 
@@ -28,7 +28,7 @@ public class Student {
     }
 
     public void setStudentAddress(String studentAddress) {
-        System.out.println("setting student address");
+        System.out.println("setting Student1 address");
         this.studentAddress = studentAddress;
     }
 
